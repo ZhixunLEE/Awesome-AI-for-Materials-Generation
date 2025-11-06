@@ -47,6 +47,27 @@ This repository presents a curated and comprehensive overview of deep generative
 
 ### 2025
 
+* **[CrystalFlow]** *CrystalFlow: a flow-based generative model for crystalline materials* [[Paper](https://www.nature.com/articles/s41467-025-64364-4.pdf) | [Code](https://github.com/ixsluo/CrystalFlow)]
+![Method](https://img.shields.io/badge/Method-Diffusion-purple)
+
+* **[MOFFlow-2]** *Flexible MOF Generation with Torsion-Aware Flow Matching* [[Paper](https://arxiv.org/pdf/2505.17914) | [Code](https://github.com/nayoung10/MOFFlow-2)]
+![Method](https://img.shields.io/badge/Method-Diffusion-purple)
+
+* **[MOF-BFN]** *MOF-BFN: Metal-Organic Frameworks Structure Prediction via Bayesian Flow Networks* [[Paper](https://openreview.net/pdf?id=pNwiFucAtA) | [Code](https://github.com/jiaor17/MOF-BFN)]
+![Method](https://img.shields.io/badge/Method-Others-gray)
+
+* **[CrysLLMGen]** *LLM Meets Diffusion: A Hybrid Framework for Crystal Material Generation* [[Paper](https://arxiv.org/pdf/2510.23040) | [Code](https://arxiv.org/pdf/2510.23040)]
+![Method](https://img.shields.io/badge/Method-Hybird-gray)
+
+* **[SGEquiDiff]** *Space Group Equivariant Crystal Diffusion* [[Paper](https://arxiv.org/pdf/2505.10994?) | [Code](https://github.com/rees-c/sgequidiff)]
+![Method](https://img.shields.io/badge/Method-Diffusion-purple)
+
+* **[MACS]** *MACS: Multi-Agent Reinforcement Learning for Optimization of Crystal Structures* [[Paper](https://arxiv.org/pdf/2506.04195)]
+![Method](https://img.shields.io/badge/Method-Others-gray)
+
+* **[UniMate]** *UNIMATE: A Unified Model for Mechanical Metamaterial Generation, Property Prediction, and Condition Confirmation* [[Paper](https://openreview.net/pdf?id=X7uVxeFS9A) | [Code](https://github.com/wzhan24/UniMate)]
+![Method](https://img.shields.io/badge/Method-Diffusion-purple)
+
 * **[VQCrystal]** *Massive discovery of crystal structures across dimensionalities by leveraging vector quantization* [[Paper](https://www.nature.com/articles/s41524-025-01613-6.pdf) | [Code](https://github.com/Fatemoisted/VQCrystal)]
 ![Method](https://img.shields.io/badge/Method-VAE-blue)
 
